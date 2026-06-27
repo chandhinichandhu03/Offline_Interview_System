@@ -1,0 +1,546 @@
+{
+  "mcq:dsa - arrays:medium": [
+    {
+      "id": 1,
+      "question": "What is the time complexity of accessing an element in an array by index?",
+      "options": [
+        "A) O(1)",
+        "B) O(N)",
+        "C) O(log N)",
+        "D) O(N log N)"
+      ],
+      "correct_answer": "A",
+      "explanation": "Arrays support constant time random access using memory offset calculation."
+    },
+    {
+      "id": 2,
+      "question": "Which of the following is a disadvantage of arrays?",
+      "options": [
+        "A) Constant time element access",
+        "B) Dynamic size adjustment",
+        "C) Fixed size upon initialization",
+        "D) High cache locality"
+      ],
+      "correct_answer": "C",
+      "explanation": "Standard arrays have a fixed size allocated in contiguous memory at initialization."
+    },
+    {
+      "id": 3,
+      "question": "What happens if you insert an element at the beginning of an array of size N?",
+      "options": [
+        "A) Requires O(1) time",
+        "B) Requires O(N) shift operations",
+        "C) Does not shift other elements",
+        "D) Fails with overflow error"
+      ],
+      "correct_answer": "B",
+      "explanation": "All N existing elements must shift right to make space at index 0."
+    },
+    {
+      "id": 4,
+      "question": "What does a 2D array typically represent?",
+      "options": [
+        "A) A line of values",
+        "B) A binary search tree",
+        "C) A table or matrix structure",
+        "D) A linear stack"
+      ],
+      "correct_answer": "C",
+      "explanation": "A 2D array represents rows and columns, like a grid or matrix."
+    },
+    {
+      "id": 5,
+      "question": "Which sorting algorithm performs in-place sorting and has O(N log N) worst-case time complexity?",
+      "options": [
+        "A) Bubble Sort",
+        "B) Quick Sort",
+        "C) Merge Sort",
+        "D) Heap Sort"
+      ],
+      "correct_answer": "D",
+      "explanation": "Heap Sort is in-place and guarantees O(N log N) in all cases."
+    }
+  ],
+  "mcq:dsa - linked lists:medium": [
+    {
+      "id": 1,
+      "question": "What is the time complexity to insert a node at the head of a singly linked list?",
+      "options": [
+        "A) O(1)",
+        "B) O(N)",
+        "C) O(log N)",
+        "D) O(N log N)"
+      ],
+      "correct_answer": "A",
+      "explanation": "Only pointer updates at the head are needed, which takes constant time."
+    },
+    {
+      "id": 2,
+      "question": "In a doubly linked list, each node contains links to which nodes?",
+      "options": [
+        "A) Only next node",
+        "B) Next and previous nodes",
+        "C) Parent and child nodes",
+        "D) Head and tail nodes"
+      ],
+      "correct_answer": "B",
+      "explanation": "Doubly linked list nodes store both next and previous pointers."
+    },
+    {
+      "id": 3,
+      "question": "Which of the following is a key advantage of linked lists over arrays?",
+      "options": [
+        "A) Constant-time random access",
+        "B) Lower memory usage per element",
+        "C) Dynamic size with easy insertion/deletion",
+        "D) Better cache locality"
+      ],
+      "correct_answer": "C",
+      "explanation": "Linked lists can grow/shrink dynamically without copying elements."
+    },
+    {
+      "id": 4,
+      "question": "What is a circular linked list?",
+      "options": [
+        "A) A list containing cycle bugs",
+        "B) A list where the tail node points to the head node",
+        "C) A list representing a wheel",
+        "D) An array-backed list"
+      ],
+      "correct_answer": "B",
+      "explanation": "In a circular linked list, the next pointer of the last node points back to the first node."
+    },
+    {
+      "id": 5,
+      "question": "What is the best way to detect a cycle in a linked list?",
+      "options": [
+        "A) Binary search",
+        "B) Floyd's Cycle-Finding Algorithm (Two Pointers)",
+        "C) Recalculating the length",
+        "D) Sorting the list pointers"
+      ],
+      "correct_answer": "B",
+      "explanation": "Floyd's tortoise and hare algorithm detects cycles in O(N) time and O(1) space."
+    }
+  ],
+  "mcq:dbms - sql queries:medium": [
+    {
+      "id": 1,
+      "question": "Which SQL statement is used to remove duplicate rows from the query output?",
+      "options": [
+        "A) UNIQUE",
+        "B) DISTINCT",
+        "C) SINGLE",
+        "D) GROUP BY UNIQUE"
+      ],
+      "correct_answer": "B",
+      "explanation": "The DISTINCT keyword filters out duplicates in SQL SELECT queries."
+    },
+    {
+      "id": 2,
+      "question": "What is the default join type in SQL when using the JOIN keyword?",
+      "options": [
+        "A) LEFT JOIN",
+        "B) RIGHT JOIN",
+        "C) INNER JOIN",
+        "D) FULL JOIN"
+      ],
+      "correct_answer": "C",
+      "explanation": "A plain JOIN clause defaults to an INNER JOIN."
+    },
+    {
+      "id": 3,
+      "question": "Which clause is used to filter group results after grouping with GROUP BY?",
+      "options": [
+        "A) WHERE",
+        "B) HAVING",
+        "C) FILTER",
+        "D) SELECT"
+      ],
+      "correct_answer": "B",
+      "explanation": "HAVING filters aggregated query results, whereas WHERE filters individual rows before grouping."
+    }
+  ],
+  "mcq:os - process management:medium": [
+    {
+      "id": 1,
+      "question": "What is a deadlock in Operating Systems?",
+      "options": [
+        "A) A system crash due to a hardware fault",
+        "B) A state where processes are blocked waiting for each other's resources",
+        "C) An infinite loop in a process execution",
+        "D) A thread termination due to segmentation fault"
+      ],
+      "correct_answer": "B",
+      "explanation": "Deadlock occurs when circular dependency of locked resources prevents progress."
+    },
+    {
+      "id": 2,
+      "question": "What is context switching?",
+      "options": [
+        "A) Moving files between folders",
+        "B) Storing CPU register states to switch CPU execution to another process",
+        "C) Modifying virtual memory page size",
+        "D) Changing directory in shell command prompt"
+      ],
+      "correct_answer": "B",
+      "explanation": "Saving CPU state of active process and loading saved state of another process to resume execution."
+    }
+  ],
+  "coding:dsa - arrays:medium": [
+    {
+      "id": 1,
+      "title": "Two Sum",
+      "description": "Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`.",
+      "examples": [
+        {
+          "input": "nums = [2,7,11,15], target = 9",
+          "output": "[0,1]"
+        }
+      ],
+      "constraints": "2 <= nums.length <= 10^4",
+      "starter_code": {
+        "python": "def solution(nums, target):\n    # Write python code here\n    pass"
+      },
+      "solution": {
+        "python": "def solution(nums, target):\n    seen = {}\n    for i, num in enumerate(nums):\n        diff = target - num\n        if diff in seen:\n            return [seen[diff], i]\n        seen[num] = i\n    return []"
+      },
+      "time_complexity": "O(N)",
+      "space_complexity": "O(N)"
+    },
+    {
+      "id": 2,
+      "title": "Maximum Subarray Sum (Kadane's Algorithm)",
+      "description": "Given an integer array `nums`, find the contiguous subarray (containing at least one number) which has the largest sum and return its sum.",
+      "examples": [
+        {
+          "input": "nums = [-2,1,-3,4,-1,2,1,-5,4]",
+          "output": "6"
+        }
+      ],
+      "constraints": "1 <= nums.length <= 10^5",
+      "starter_code": {
+        "python": "def solution(nums):\n    # Write python code here\n    pass"
+      },
+      "solution": {
+        "python": "def solution(nums):\n    max_so_far = nums[0]\n    curr_max = nums[0]\n    for x in nums[1:]:\n        curr_max = max(x, curr_max + x)\n        max_so_far = max(max_so_far, curr_max)\n    return max_so_far"
+      },
+      "time_complexity": "O(N)",
+      "space_complexity": "O(1)"
+    }
+  ],
+  "math:calculus:medium": [
+    {
+      "id": 1,
+      "type": "problem",
+      "question": "Find the derivative of f(x) = 3x^2 + 5x - 7 with respect to x.",
+      "hint": "Use the power rule: d/dx(x^n) = n*x^(n-1).",
+      "solution": "Applying the power rule to each term:\nd/dx(3x^2) = 6x\nd/dx(5x) = 5\nd/dx(-7) = 0\nSumming these up gives 6x + 5.",
+      "answer": "6x + 5"
+    },
+    {
+      "id": 2,
+      "type": "problem",
+      "question": "Evaluate the definite integral of 2x from x=1 to x=3.",
+      "hint": "The antiderivative of 2x is x^2. Evaluate F(3) - F(1).",
+      "solution": "Find antiderivative F(x) = x^2.\nEvaluate at boundaries: F(3) = 9, F(1) = 1.\nSubtract: 9 - 1 = 8.",
+      "answer": "8"
+    }
+  ],
+  "physics:mechanics:medium": [
+    {
+      "id": 1,
+      "type": "problem",
+      "question": "A block of mass 5 kg is accelerated by a net force of 20 N. What is the acceleration of the block?",
+      "hint": "Use Newton's Second Law: F = m * a.",
+      "solution": "Rearrange Newton's formula: a = F / m.\nSubstitute the values: a = 20 N / 5 kg = 4 m/s^2.",
+      "answer": "4 m/s^2"
+    }
+  ],
+  "math:pythagoras theorem:medium": [
+    {
+      "id": 1,
+      "type": "problem",
+      "question": "A right-angled triangle has legs a=3 and b=4. What is the length of the hypotenuse?",
+      "hint": "Use Pythagoras theorem.",
+      "solution": "[a^2 + b^2]^0.5",
+      "answer": "5"
+    },
+    {
+      "id": 2,
+      "type": "problem",
+      "question": "The hypotenuse of a right-angled triangle is 13 and one leg is 5. Find the other leg's length.",
+      "hint": "Rearrange Pythagoras theorem.",
+      "solution": "[hypotenuse^2 - leg^2]^0.5",
+      "answer": "4"
+    },
+    {
+      "id": 3,
+      "type": "problem",
+      "question": "What is the length of the hypotenuse if the legs measure 6 and 8?",
+      "hint": "Use Pythagoras theorem.",
+      "solution": "[leg1^2 + leg2^2]^0.5",
+      "answer": "10"
+    },
+    {
+      "id": 4,
+      "type": "problem",
+      "question": "If the hypotenuse of a right-angled triangle is 12 and one leg is 8, what is the length of the other leg?",
+      "hint": "Rearrange Pythagoras theorem.",
+      "solution": "[hypotenuse^2 - leg^2]^0.5",
+      "answer": "4"
+    },
+    {
+      "id": 5,
+      "type": "problem",
+      "question": "Two legs of a right-angled triangle have lengths 7 and 24. Find the length of the hypotenuse.",
+      "hint": "Use Pythagoras theorem.",
+      "solution": "[leg1^2 + leg2^2]^0.5",
+      "answer": "25"
+    },
+    {
+      "id": 1,
+      "type": "problem",
+      "question": "What is the length of hypotenuse in a right-angled triangle with legs 3 and 4?",
+      "hint": "Use Pythagoras theorem (a^2 + b^2 = c^2)",
+      "solution": "[sqrt(9 + 16)]",
+      "answer": "5"
+    },
+    {
+      "id": 2,
+      "type": "problem",
+      "question": "In a right-angled triangle with hypotenuse of length 7 and one leg of length 3, find the other leg's length.",
+      "hint": "Use Pythagoras theorem (a^2 + b^2 = c^2)",
+      "solution": "[sqrt(49 - 9)]",
+      "answer": "5"
+    },
+    {
+      "id": 3,
+      "type": "problem",
+      "question": "Determine the length of the hypotenuse in a right-angled triangle if both legs are of length 6.",
+      "hint": "Use Pythagoras theorem (a^2 + b^2 = c^2)",
+      "solution": "[sqrt(36 + 36)]",
+      "answer": "12"
+    },
+    {
+      "id": 4,
+      "type": "problem",
+      "question": "What is the length of hypotenuse in a right-angled triangle where the legs have lengths 5 and 12?",
+      "hint": "Use Pythagoras theorem (a^2 + b^2 = c^2)",
+      "solution": "[sqrt(25 + 144)]",
+      "answer": "13"
+    },
+    {
+      "id": 5,
+      "type": "problem",
+      "question": "Calculate the length of a leg in a right-angled triangle with hypotenuse of length 8 and another leg of length 6.",
+      "hint": "Use Pythagoras theorem (a^2 + b^2 = c^2)",
+      "solution": "[sqrt(64 - 36)]",
+      "answer": "4"
+    }
+  ],
+  "math:integration:easy": [
+    {
+      "id": 1,
+      "type": "problem",
+      "question": "Find the integral of 2x from 0 to 3.",
+      "hint": "Use the power rule for integration.",
+      "solution": "[Integral of 2x] = [2*x^(n+1)] evaluated from 0 to 3 with n=1.",
+      "answer": "8"
+    },
+    {
+      "id": 2,
+      "type": "problem",
+      "question": "Calculate the integral of sin(x) between 0 and pi/2.",
+      "hint": "Recall that the integral of sin(x) is -cos(x) plus a constant.",
+      "solution": "[Integral of sin(x)] from 0 to pi/2 equals [-cos(pi/2) + cos(0)] = 1.",
+      "answer": "1"
+    },
+    {
+      "id": 3,
+      "type": "problem",
+      "question": "Compute the integral of e^x from 1 to e.",
+      "hint": "Use substitution u = e^x.",
+      "solution": "[Integral of e^x] from 1 to e equals [e^(u)] evaluated from 1 to e, where u=e^x.",
+      "answer": "e-1"
+    },
+    {
+      "id": 1,
+      "type": "problem",
+      "question": "Find the integral of 3x dx.",
+      "hint": "Use integration rules.",
+      "solution": "Integrate term by term. The answer is 1.5x^2.",
+      "answer": "1.5x^2"
+    },
+    {
+      "id": 2,
+      "type": "problem",
+      "question": "Find the integral of sin(x) dx.",
+      "hint": "Recall the integral of sin(x).",
+      "solution": "Integrate by parts or use standard integration formulas. The answer is -cos(x).",
+      "answer": "-cos(x)"
+    },
+    {
+      "id": 3,
+      "type": "problem",
+      "question": "Find the integral of e^(2x) dx.",
+      "hint": "Recall the integral of e^(ax).",
+      "solution": "Integrate using the exponential rule. The answer is (1/2)e^(2x).",
+      "answer": "(1/2)e^(2x)"
+    }
+  ],
+  "mcq:dsa - trees:medium": [
+    {
+      "id": 1,
+      "question": "Which of the following is a property specific to Binary Search Trees?",
+      "options": [
+        "A) All nodes have unique values.",
+        "B) Each left child is smaller than the parent node and each right child is larger than the parent node.",
+        "C) The root node can have any value.",
+        "D) Nodes with the same value form a single chain."
+      ],
+      "correct_answer": "B",
+      "explanation": "In a Binary Search Tree, the left subtree of a node contains only nodes with keys less than the node itself, and the right subtree contains only nodes with keys greater than the node."
+    },
+    {
+      "id": 2,
+      "question": "How does Depth-First Search (DFS) traverse trees differently compared to Breadth-First Search (BFS)?",
+      "options": [
+        "A) DFS explores all levels of a tree before moving on to the next level while BFS does not.",
+        "B) DFS starts from the root and visits the neighbor nodes recursively, exploring as far as possible along each branch before backtracking, whereas BFS starts from the root and explores all nodes at the current level before moving on to the next level.",
+        "C) Both DFS and BFS start from the root and explore the tree in a depth-wise manner but DFS is faster than BFS.",
+        "D) DFS does not have a time complexity while BFS has a time complexity of O(n)."
+      ],
+      "correct_answer": "B",
+      "explanation": "DFS starts from the root and visits the neighbor nodes recursively, exploring as far as possible along each branch before backtracking. On the other hand, BFS starts from the root and explores all nodes at the current level before moving on to the next level."
+    }
+  ],
+  "coding:linked list:hard": [
+    {
+      "title": "Reverse K-Nodes in a Linked List",
+      "description": "Given a linked list of size N and an integer K, reverse the nodes of the linked list in groups of K.",
+      "input_format": "The input consists of two lines. The first line contains an integer N representing the number of nodes in the linked list. The second line contains N space-separated integers representing the values of the nodes from the head to the tail.",
+      "output_format": "The output is a new linked list with nodes reversed in groups of K.",
+      "constraints": "1 <= N <= 10^5, 1 <= K <= N, 1 <= node values <= 10^9",
+      "hint": "Consider using two pointers: one starting from the head and moving K steps at a time, and another starting from K steps behind, meeting in the middle. Then, swap the pointers' nodes and continue.",
+      "solution": {
+        "python": "(code snippet in Python demonstrating reverse-k-nodes algorithm)"
+      },
+      "starter_code": {
+        "python": "def solution():\n    pass"
+      },
+      "time_complexity": "O(N)",
+      "space_complexity": "O(1)",
+      "tags": [
+        "Linked List",
+        "Reverse",
+        "Recursion"
+      ]
+    }
+  ],
+  "physics:total internal reflection:medium": [
+    {
+      "id": 1,
+      "type": "problem",
+      "question": "What is the minimum angle of incidence for total internal reflection in a medium with refractive index 'n' when incident on a boundary with air?",
+      "hint": "Use Snell's law and the fact that sin(\u03b8) = 1/n",
+      "solution": "Solve sin(\u03b8i) = 1/n for \u03b8i. The minimum value occurs when sin(\u03b8i) = 1.",
+      "answer": "sin^-1(1/n)"
+    },
+    {
+      "id": 2,
+      "type": "problem",
+      "question": "At what angle will light traveling in water be totally reflected back into the water when it encounters an air-water interface?",
+      "hint": "Water has a refractive index of approximately 1.33.",
+      "solution": "Solve sin(\u03b8i) = 1/1.33 for \u03b8i.",
+      "answer": "sin^-1(1/1.33)"
+    },
+    {
+      "id": 3,
+      "type": "problem",
+      "question": "A ray of light is traveling in a medium with refractive index 'n' and strikes an interface with another medium having refractive index 'm'. At what angle will the ray be totally reflected if 'n > m'?",
+      "hint": "The critical angle is when sin(\u03b8c) = n*sin(90-\u03b8t)",
+      "solution": "Solve sin(\u03b8c) = n*sin(90 - sin^-1(1/m)) for \u03b8c.",
+      "answer": "sin^-1(n*sin(90 - sin^-1(1/m)))"
+    },
+    {
+      "id": 4,
+      "type": "problem",
+      "question": "How does the angle of total internal reflection change when the refractive index of the medium increases?",
+      "hint": "The minimum angle for total internal reflection depends on the refractive index.",
+      "solution": "Decreases as the refractive index increases.",
+      "answer": "decreases"
+    },
+    {
+      "id": 5,
+      "type": "problem",
+      "question": "What happens to light traveling in a glass (refractive index = 1.5) when it encounters an oil-glass interface (oil refractive index = 1.3)?",
+      "hint": "Consider the critical angle for total internal reflection.",
+      "solution": "It is not totally reflected as the critical angle is greater than the angle of incidence.",
+      "answer": "Not totally reflected"
+    },
+    {
+      "id": 1,
+      "type": "problem",
+      "question": "Light travels from glass (n=1.5) to water (n=1.33). If the angle of incidence is greater than 42 degrees, will light undergo total internal reflection?",
+      "hint": "Consider refractive indices.",
+      "solution": "Yes, because n_glass > n_water.",
+      "answer": "Yes"
+    },
+    {
+      "id": 2,
+      "type": "problem",
+      "question": "Light travels from diamond (n=2.42) to air (n=1). If the angle of incidence is 20 degrees, will light undergo total internal reflection?",
+      "hint": "Consider refractive indices.",
+      "solution": "Yes, because n_diamond > n_air.",
+      "answer": "Yes"
+    },
+    {
+      "id": 3,
+      "type": "problem",
+      "question": "An object is submerged in a prism of angle 60 degrees and refractive index 1.7. What is the minimum angle of incidence for total internal reflection?",
+      "hint": "Use sin(i) = n_prism / sin(r)', where r is the refracted angle.",
+      "solution": "Arcsin(1/sin(30 degrees))",
+      "answer": "54.74 degrees"
+    },
+    {
+      "id": 4,
+      "type": "problem",
+      "question": "A ray of light is traveling through a glass slab (n=1.5). If the angle of incidence is increased from 30 to 60 degrees, will there be total internal reflection?",
+      "hint": "Consider refractive indices.",
+      "solution": "Yes, because angle exceeds critical angle of glass.",
+      "answer": "Yes"
+    },
+    {
+      "id": 5,
+      "type": "problem",
+      "question": "If the angle of incidence is greater than the critical angle for total internal reflection in a medium with refractive index 1.33, find the angle of refraction for light passing into vacuum.",
+      "hint": "Critical angle can be found using sin(i) = n_medium / 1.",
+      "solution": "Arcsin(1/n_medium)",
+      "answer": "90 degrees"
+    }
+  ],
+  "coding:arrays:easy": [
+    {
+      "title": "Find the Duplicate Number",
+      "description": "Given an array of integers, find if there is any duplicate number in the array.",
+      "input_format": "A positive integer array A with at least two elements.",
+      "output_format": "Boolean value - true if a duplicate exists, false otherwise",
+      "constraints": "1 <= length(A) <= 10^5\n-10^9 <= A[i] <= 10^9",
+      "hint": "You can use XOR operation to find duplicates in an array.",
+      "solution": {
+        "python": "```python\ndef find_duplicate(A):\n    result = 0\n    for i in A:\n        result ^= i\n    return bin(result)[3:] == '1'*len(A)\n```"
+      },
+      "starter_code": {
+        "python": "def solution():\n    pass"
+      },
+      "time_complexity": "O(N)",
+      "space_complexity": "O(1)",
+      "tags": [
+        "Array",
+        "XOR",
+        "Duplicate"
+      ]
+    }
+  ]
+}
