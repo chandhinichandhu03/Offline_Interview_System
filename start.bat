@@ -7,7 +7,7 @@ echo WARNING: Please ensure Ollama is running (ollama serve).
 pause
 
 echo Starting Backend API...
-start "Backend API" cmd /k "cd backend && call venv\Scripts\activate.bat && python -c ""from app.database.db import init_db; init_db()"" && uvicorn main:app --reload --port 8000"
+start "Backend API" cmd /k "cd backend && ""%USERPROFILE%\ois_venv\Scripts\python.exe"" -c ""from app.database.db import init_db; init_db()"" && ""%USERPROFILE%\ois_venv\Scripts\uvicorn.exe"" main:app --reload --host 127.0.0.1 --port 8000"
 
 echo Starting Frontend...
 start "Frontend UI" cmd /k "cd frontend && npm run dev"
